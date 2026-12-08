@@ -6,7 +6,7 @@ A real-time computer vision application built with Python, OpenCV, MediaPipe, an
 
 * **Hand Gesture Controls:**
   * **Volume Control:** Pinch your thumb and index finger together or apart to adjust macOS system output volume in real time.
-  * **Gesture Image Popups:** Trigger contextual popup images (`image.jpg`, `erm.jpg`, `sir.jpg`, `smiley.jpg`) based on specific finger combinations.
+  * **Gesture Image Popups:** Trigger contextual popup images (`image.jpg`, `image1.jpg`, `image2.jpg`, `image3.jpg`) based on specific finger combinations.
   * **3D Interactive Wireframe Sphere:** Renders a 3D perspective sphere anchored to your palm that rotates and scales dynamically with your hand orientation and pinch distance.
   * **Landmark Overlay Toggle:** Switch between displaying fingertip names (`Thumb`, `Index`, etc.) or raw MediaPipe landmark IDs (`0`–`20`).
 
